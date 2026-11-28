@@ -1,38 +1,60 @@
 # Meta Ads Performance Analysis | Power BI
 
-## Overview
-An interactive Power BI project exploring Meta advertising campaign performance, audience engagement, and conversion outcomes. The report is designed to help analyze campaign activity and identify performance patterns across available campaign and audience dimensions.
+## Project Overview
+An interactive Microsoft Power BI dashboard for exploring Meta advertising performance across campaign activity, audience engagement, and purchase outcomes. The report combines KPI cards, charts, a map, and interactive filters to make the available advertising data easier to explore.
 
-## Key Metrics
-- Impressions: **216K**
-- Clicks: **25.4K**
-- Purchases: **1.3K**
-- Engagements: **29K**
-- Click-through rate (CTR): **11.76%**
-- Engagement rate: **13.56%**
-- Conversion rate: **5.21%**
-- Purchase rate: **0.61%**
-- Total budget: **2.5M** (dataset units)
-- Average campaign budget: **50.7K** (dataset units)
+## Dashboard Preview
+![Meta Ads Performance Dashboard](Dashboard.png)
 
-> Metrics are reported from the dashboard and dataset as currently documented. Rates depend on the project's measure definitions; budget values are presented in dataset units, not a specified currency.
+## Key Metrics Shown in the Dashboard
+The uploaded dashboard screenshot displays the following values:
 
-## Questions Explored
-- How do clicks and engagement compare with impressions?
-- Which campaign or audience segments appear to perform differently?
-- How do purchases and conversion measures vary across the available dimensions?
-- How is budget distributed across campaigns?
+| Metric | Dashboard value |
+|---|---:|
+| Impressions | 1.5K |
+| Clicks | 185 |
+| Shares | 12 |
+| Comments | 29 |
+| Engagements | 226 |
+| Purchases | 11 |
+| CTR | 12.13% |
+| Engagement Rate | 14.82% |
+| Conversion Rate | 5.9% |
+| Purchase Rate | 0.72% |
+| Total Budget | 19.67K |
+| AVG BUDGET PER... | 19.67K |
 
-## Tools
+*Values are transcribed from the dashboard screenshot and may be rounded. The final KPI label is truncated in the screenshot, so it is retained as displayed. The budget's currency/unit is not specified in the screenshot.*
+
+## Dashboard Analysis
+The report includes visual analysis of:
+- Engagements by gender
+- Engagements by user age
+- Engagements by week number and ad type
+- Engagements by country
+- A weekday-by-week number breakdown
+- Ad-type comparisons
+
+## Interactive Filters
+Users can explore the report using the visible slicers and controls:
+- Ad platform: Facebook and Instagram
+- Dynamic measure selector
+- Campaign name
+- Target interests
+- Month
+
+## Tools and Skills
 - Microsoft Power BI
 - DAX measures
-- Data visualization and interactive reporting
+- Interactive dashboard design
+- Data visualization
+- Campaign and audience performance analysis
 
 ## Repository Contents
-- `Dataset/` — CSV data files.
-- `Documentation/` — business requirements and dashboard insights.
-- `Project/` — Power BI report file.
+- `Dashboard.png` — dashboard screenshot preview.
+- `Dataset/` — CSV source files used in the project.
+- `Documentation/` — Business Requirements Document and Dashboard Insights.
+- `Project/Meta Project.pbix` — Power BI report file.
 
-## Limitations
-This is a portfolio analysis of the supplied dataset. Dashboard metrics alone do not establish causality or guarantee real-world campaign performance. Interpret results within the dataset's definitions and coverage.
-
+## Notes and Limitations
+This is an analysis of the data included in this repository. KPI values and rates should be interpreted according to the report's measure definitions and dataset coverage. The dashboard is descriptive and does not establish that an advertising activity caused a particular outcome. Budget values are shown in the dataset's units; no currency is specified here.
